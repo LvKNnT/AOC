@@ -1,0 +1,9 @@
+# Advent of Code 2026
+
+This year is an interesting years. LOL
+
+## DAY 1
+Still a simple counting problem but somehow im bad at it :sob:
+
+## DAY 2
+Using a little trick at P2 but meh P:
