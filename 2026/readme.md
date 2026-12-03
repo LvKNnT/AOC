@@ -7,3 +7,6 @@ Still a simple counting problem but somehow im bad at it :sob:
 
 ## DAY 2
 Using a little trick at P2 but meh P:
+
+## DAY 3
+A nice geometry/counting problem
