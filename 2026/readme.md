@@ -10,3 +10,9 @@ Using a little trick at P2 but meh P:
 
 ## DAY 3
 A nice geometry/counting problem
+
+## DAY 4
+Maybe I dont know how to count
+
+## DAY 5
+Counting ahhh problem again
