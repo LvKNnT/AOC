@@ -16,3 +16,15 @@ Maybe I dont know how to count
 
 ## DAY 5
 Counting ahhh problem again
+
+## DAY 6
+Structure ahh problem
+
+## DAY 7
+Dark magical Gauss elimination
+
+## DAY 8
+Binary search + divide and conquer = day 8
+
+## DAY 9
+I love graph :(
