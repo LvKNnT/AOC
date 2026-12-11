@@ -393,7 +393,7 @@ signed main() {
 //    }
 
     // P1();
-    P2();
+    // P2();
 
     auto end = std::chrono::high_resolution_clock::now();
     auto elapsed = std::chrono::duration_cast<std::chrono::nanoseconds>(end - begin);

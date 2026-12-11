@@ -31,3 +31,6 @@ I love graph :(
 
 ## DAY 10
 I luv heuristic function
+
+## DAY 11
+Range optimization my love
