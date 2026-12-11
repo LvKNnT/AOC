@@ -28,3 +28,6 @@ Binary search + divide and conquer = day 8
 
 ## DAY 9
 I love graph :(
+
+## DAY 10
+I luv heuristic function
